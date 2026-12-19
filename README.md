@@ -50,12 +50,16 @@ A feedback resistor provides hysteresis to help prevent rapid switching near the
 | Power Supply     |        1 | 5V DC                      |
 
 ## Proteus Simulation
+<img width="1410" height="947" alt="Screenshot 2026-12-19 202030" src="https://github.com/user-attachments/assets/28504551-742f-4696-8d31-f118cea44baa" />
+
 
 The circuit was designed and simulated using Proteus to verify its operation before hardware implementation.
 
 
 
 ## Hardware Implementation
+
+<img width="960" height="1008" alt="WhatsApp Image 2026-12-19 at 7 54 02 PM" src="https://github.com/user-attachments/assets/8e964763-1074-41cd-9a6e-49ad216c9495" />
 
 The circuit was assembled on a breadboard using the components listed above.
 
