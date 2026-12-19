@@ -83,6 +83,14 @@ Some common issues encountered during circuit development:
 - **Relay clicking repeatedly:** Check the comparator threshold and hysteresis feedback.
 - **Proteus simulation issues:** Verify component models and connections.
 
+ ## Project Demonstration
+
+### Video 1 – Circuit Demonstration
+[Watch Video 1](Images_Videos/Video1.mp4)
+
+### Video 2 – Hardware Testing
+[Watch Video 2](Images_Videos/Video2.mp4)
+
 ## Applications
 
 - Automatic street lighting systems.
